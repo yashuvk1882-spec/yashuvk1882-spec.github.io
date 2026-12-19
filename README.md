@@ -1,11 +1,13 @@
 # Yashavanth U — Portfolio
 
-A responsive, single-page portfolio built with plain HTML, CSS, and JavaScript. It presents the four public projects on [yashuvk1882-spec](https://github.com/yashuvk1882-spec): a Power BI hospital analytics report, an Excel IT tickets analysis, a MySQL social media analysis, and a diabetic retinopathy domain adaptation research prototype. Project cards link to published portfolio pages, the interactive Power BI report, workbook and presentation files, SQL source, and project documentation where available.
+A responsive, single-page portfolio of data analytics, business intelligence, SQL, Excel, and machine learning work. It covers four public projects: hospital analytics in Power BI and SQL, IT ticket analysis in Excel, social media analysis in MySQL, and a diabetic retinopathy DANN research prototype.
 
-## Preview locally
+## Live site
 
-Open `index.html` in a browser. No build step or package installation is required. Google Fonts load when the browser has an internet connection; system font fallbacks are included.
+[Visit the portfolio](https://yashuvk1882-spec.github.io/)
 
-## Publish with GitHub Pages
+## Repository
 
-To publish this personal portfolio, create or choose a repository for the profile site, copy the contents of this folder into its root, and enable GitHub Pages for the selected branch in repository settings. Review the links and project details before publishing.
+The site is built with plain HTML, CSS, and JavaScript. GitHub Pages publishes `index.html` from the root of the `main` branch.
+
+Project cards link to the interactive Power BI report, project pages, workbook, SQL source, presentation, and project documentation where available. The diabetic retinopathy app is an academic prototype only; it is not a medical device.
